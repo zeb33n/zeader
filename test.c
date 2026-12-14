@@ -1,8 +1,9 @@
 #include <stdbool.h>
+#include <stdio.h>
+
 #define ZEADER_DYN
 
 #include "zeaderfile.h"
-#include "stdio.h"
 
 bool is_array_equal(void* a, const void* b, unsigned long n) {
   for (int i = 0; i < n; i++) {
